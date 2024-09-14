@@ -5,5 +5,5 @@ Github Proficiency: Version Control and Automation Unleashed
 
 -Configure Git
 
-![image](https://github.com/user-attachments/assets/596142e2-a3ca-4dff-921f-8a7aef656ef3)
+![image](https://github.com/user-attachments/assets/cd6e2f18-1192-4f2f-bdb2-5ceff9b79cb9)
 
